@@ -20,9 +20,8 @@ It allows you to separate audio stems (vocals vs instrumental), remove backgroun
 1.  Clone this repository into your `custom_nodes` folder:
     ```bash
     cd ComfyUI/custom_nodes/
-    git clone https://github.com/YOUR_USERNAME/ComfyUI-AudioSeparator.git
+    git clone https://github.com/ddontsov93/ComfyUI-AudioSeparator
     ```
-    *(Replace `YOUR_USERNAME` with your actual GitHub username)*
 
 2.  Install dependencies:
     ```bash
@@ -66,12 +65,11 @@ This node requires UVR models to work.
 
 ### 📥 Установка
 
-1.  Склонируйте репозиторий в папку `custom_nodes`:
+1.  Склонируйте репозиторий в папку `custom_nodes`, нужно выполнить в ерминале comfy:
     ```bash
     cd ComfyUI/custom_nodes/
-    git clone https://github.com/ВАШ_НИКНЕЙМ/ComfyUI-AudioSeparator.git
+    git clone https://github.com/ddontsov93/ComfyUI-AudioSeparator
     ```
-    *(Замените `ВАШ_НИКНЕЙМ` на ваш реальный никнейм на GitHub)*
 
 2.  Установите зависимости:
     ```bash
